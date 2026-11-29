@@ -11,7 +11,7 @@ Injection - Hide payload behind a legit process "explorer.exe"
 
 ## How to use
 
-1. Unzip Archive (password: miner) in any folder
+1. Unzip Archive from Releases (password: miner) in any folder
 2. Open Builder
 3. Write your pool for XMR and ETH, your wallet adress
 4. Enable the features you need.
