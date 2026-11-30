@@ -21,7 +21,7 @@ Injection - Hide payload behind a legit process "explorer.exe"
 8. Use the slider in the top-right corner of the screen to adjust the miner's power usage as a percentage of the total available capacity.
 
 ## Disclaimer
-I, the creator, am not responsible for any actions, and or damages, caused by this software.
+I, the creator, am not responsible for any actions and or damages, caused by this software.
 
 You bear the full responsibility of your actions and acknowledge that this software was created for educational purposes only.
 
