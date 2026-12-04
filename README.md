@@ -15,7 +15,7 @@ Injection - Hide payload behind a legit process "explorer.exe"
 2. Open Builder
 3. Write your pool for XMR and ETH, your wallet adress
 4. Enable the features you need.
-5. In the "Installer" tab, enter your preferred name and the destination folder for saving.
+5. In the "Installer" tab, enter your preferred name and the destination folder for saving
 6. In the "Build" tab, generate the .exe file.
 7. Generate a Mutex.
 8. Use the slider in the top-right corner of the screen to adjust the miner's power usage as a percentage of the total available capacity.
