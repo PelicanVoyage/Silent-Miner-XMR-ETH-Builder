@@ -3,7 +3,7 @@
 <img width="624" height="577" alt="216824842-c4d42c5a-64ce-4020-ae7f-8864078572a7" src="https://github.com/user-attachments/assets/ca916345-9da6-4ffc-a6a3-bd87fb74cb4f" />
 
 ## Main Info
-.NET - Coded in Visual Basic .NET, required framework 4.0 dependency.
+.NET - Coded in Visual Basic .NET, required framework 4.0 dependency
 
 Codedom - No need for external library to compile
 
