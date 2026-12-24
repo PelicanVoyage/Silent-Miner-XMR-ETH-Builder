@@ -18,7 +18,7 @@ Injection - Hide payload behind a legit process "explorer.exe"
 5. In the "Installer" tab, enter your preferred name and the destination folder for saving
 6. In the "Build" tab, generate the .exe file
 7. Generate a Mutex
-8. Use the slider in the top-right corner of the screen to adjust the miner's power usage as a percentage of the total available capacity.
+8. Use the slider in the top-right corner of the screen to adjust the miner's power usage as a percentage of the total available capacity
 
 ## Disclaimer
 I, the creator, am not responsible for any actions and or damages, caused by this software.
